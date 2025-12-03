@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>mysticxiang</title>
+
+  <!-- 引入 Bootstrap 4 的 CSS（来自 jsDelivr CDN） -->
+  <!-- 说明：Bootstrap 官方的快速开始文档指出，可通过 CDN 方式快速引入 CSS。 -->
+  <!-- 参考：Bootstrap 4.4 文档中提供的 CDN 引入示例。 -->
+  <!-- :contentReference[oaicite:0]{index=0} -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css"
+        integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh"
+        crossorigin="anonymous" />
+
+  <!-- 这里可以加自己的自定义样式 -->
+  <style>
+    /* 页面整体背景 */
+    body {
+      background: #0a0a0a;
+      color: #f0f0f0;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    /* 大标题 */
+    .hero {
+      padding: 120px 0;
+      background: url('https://source.unsplash.com/featured/?mystic,night') center/cover no-repeat;
+      text-align: center;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.6);
+    }
+    .hero h1 {
+      position: relative;
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .hero p {
+      position: relative;
+      font-size: 1.25rem;
+    }
+
+    /* 导航栏 */
+    .navbar-dark .navbar-nav .nav-link {
+      color: #ddd;
+    }
+    .navbar-dark .navbar-nav .nav-link:hover {
+      color: #fff;
+    }
+
+    /* 内容区小标题 */
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+
+    /* 特色卡片 */
+    .feature-card {
+      background: #111;
+      border: none;
+      transition: transform 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: scale(1.02);
+    }
+    .feature-card .card-body {
+      color: #ddd;
+    }
+
+    /* 页脚 */
+    footer {
+      background: #111;
+      padding: 40px 0;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #888;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+      .hero p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 导航 -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-transparent">
+    <div class="container">
+      <a class="navbar-brand font-weight-bold" href="#">mysticxiang</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse"
+              data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">关于</a></li>
+          <li class="nav-item"><a class="nav-link" href="#works">作品</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">联系</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 头图 / Hero 区 -->
+  <section class="hero d-flex align-items-center justify-content-center">
+    <div class="text-center">
+      <h1>mysticxiang</h1>
+      <p>探索未知的故事与灵感</p>
+      <a href="#works" class="btn btn-outline-light btn-lg mt-4">看我的作品</a>
+    </div>
+  </section>
+
+  <!-- 关于区 -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center">关于我</h2>
+      <p class="lead text-center mx-auto" style="max-width:800px;">
+        我是 mysticxiang，一个热爱神秘与故事的创作者，专注于短视频、写作与视觉叙事。
+        这里记录着我对世界的好奇与探索，也欢迎你一起加入这段旅程。
+      </p>
+    </div>
+  </section>
+
+  <!-- 作品区 -->
+  <section id="works" class="py-5 bg-dark">
+    <div class="container">
+      <h2 class="section-title text-center">精选作品</h2>
+
+      <div class="row">
+
+        <div class="col-md-4 mb-4">
+          <div class="card feature-card">
+            <img src="https://source.unsplash.com/collection/9580900/600x400" class="card-img-top" alt="作品1">
+            <div class="card-body">
+              <h5 class="card-title">短视频悬疑系列</h5>
+              <p class="card-text">聚焦谜团与惊悚的短视频，带你在每集30秒之内进入紧张情节。</p>
+              <a href="#" class="btn btn-sm btn-outline-light">查看</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card feature-card">
+            <img src="https://source.unsplash.com/collection/9580901/600x400" class="card-img-top" alt="作品2">
+            <div class="card-body">
+              <h5 class="card-title">谜题解读文章</h5>
+              <p class="card-text">深入探讨历史谜团、文化密码，文字与图像并重的专栏。</p>
+              <a href="#" class="btn btn-sm btn-outline-light">阅读</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card feature-card">
+            <img src="https://source.unsplash.com/collection/9580902/600x400" class="card-img-top" alt="作品3">
+            <div class="card-body">
+              <h5 class="card-title">摄影与视觉故事</h5>
+              <p class="card-text">用相机捕捉夜与光的诗意，呈现独特视角的影像系列。</p>
+              <a href="#" class="btn btn-sm btn-outline-light">浏览</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系区 -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center">联系我</h2>
+      <p class="text-center mb-4">欢迎留言、合作或分享你的故事。</p>
+
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <div class="form-group">
+              <label for="name" class="sr-only">姓名</label>
+              <input type="text" class="form-control" id="name" placeholder="你的名字" required>
+            </div>
+            <div class="form-group">
+              <label for="email" class="sr-only">邮箱</label>
+              <input type="email" class="form-control" id="email" placeholder="你的邮箱" required>
+            </div>
+            <div class="form-group">
+              <label for="message" class="sr-only">留言</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="写点什么..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-outline-dark btn-block">发送</button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 mysticxiang. All Rights Reserved.</p>
+      <p>静静守望，探索未知。</p>
+    </div>
+  </footer>
+
+  <!-- 引入 Bootstrap 及相关 JS（依赖 jQuery 和 Popper.js） -->
+  <!-- 这部分同样参照官方 quick start 提示，将 JS 放在 body 结束前 -->
+  <!-- :contentReference[oaicite:1]{index=1} -->
+  <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"
+          integrity="sha384-J6qa4849blE2+poTn3wJI2k+oWl5/7i8e1Qi/nczv+YE1hv1y8nU0C2x+Fj58N9g"
+          crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+          integrity="sha384-Q6E9RHvbIyZFJoft+2mJgUXwQaa6kided8MomnXl0ZyM3BoPes7fdG5fQ10lB8X"
+          crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js"
+          integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6"
+          crossorigin="anonymous"></script>
+</body>
+</html>
